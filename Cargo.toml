@@ -1,0 +1,11 @@
+[package]
+name = "my-painter"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+gtk = { version = "0.10.0", package = "gtk4", features = ["v4_6"] }
+cairo-rs = { version = "0.21.1" }
+gdk-pixbuf = "0.18"
+image = "0.24"
+projgeom2d = { version = "0.1.0", path = "../projgeom2d" }
